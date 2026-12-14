@@ -1,10 +1,11 @@
 # MBL e Partido Missão
 
-## Vídeo de apresentação
+## Capa do Repositório
 
-[![Vídeo de apresentação](./img/Capa%20Partido%20Missão.png)](./video-apresentação/Partido%20Missao%20video.mp4)
+![Capa do Repositório](./img/Capa%20Partido%20Missão.png)
+## Vídeo de Apresentação
 
-> clique na capa para assistir ao video de apresentação.
+https://github.com/user-attachments/assets/21a798e2-f7ee-4819-a7a2-7f9244463133
 
 Este repositório reúne um site desenvolvido como atividade acadêmica sobre o Movimento Brasil Livre (MBL) e o Partido Missão. O conteúdo apresenta informações históricas, a criação da legenda, propostas políticas, as eleições de 2026 e referências para consulta.
 
