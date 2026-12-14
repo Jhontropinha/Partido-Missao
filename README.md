@@ -2,9 +2,11 @@
 
 ## Vídeo de apresentação
 
-[![Vídeo de apresentação](video-apresentação/Capa%20Partido%20Missão.png)](video-apresentação/Video%20Apresentação.mp4)
+[![Vídeo de apresentação](video-apresentação/Capa%20Partido%20Missão.png)](https://livecodes.io/?mode=result&no-defaults=true&html=%3Cbody%20style%3D%22margin%3A0%3Bbackground%3Ablack%22%3E%3Cvideo%20controls%20playsinline%20style%3D%22width%3A100%25%3Bheight%3A100%25%22%20src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2FJhontropinha%2FPartido-Missao%2Fmain%2Fvideo-apresenta%25C3%25A7%25C3%25A3o%2FVideo%2520Apresenta%25C3%25A7%25C3%25A3o.mp4%22%3E%3C%2Fvideo%3E)
 
-> clique na capa para assistir ao video de apresentação.
+Clique na capa para abrir o vídeo no LiveCodes e pressione ▶ para assistir (1 min).
+
+[Baixar o vídeo em MP4 (28 MB)](https://raw.githubusercontent.com/Jhontropinha/Partido-Missao/main/video-apresenta%C3%A7%C3%A3o/Video%20Apresenta%C3%A7%C3%A3o.mp4)
 
 Este repositório reúne um site desenvolvido como atividade acadêmica sobre o Movimento Brasil Livre (MBL) e o Partido Missão. O conteúdo apresenta informações históricas, a criação da legenda, propostas políticas, as eleições de 2026 e referências para consulta.
 
