@@ -1,5 +1,11 @@
 # MBL e Partido Missão
 
+## Vídeo de apresentação
+
+[![Vídeo de apresentação](video-apresentação/Capa%20Partido%20Missão.png)](video-apresentação/Video%20Apresentação.mp4)
+
+> clique na capa para assistir ao video de apresentação.
+
 Este repositório reúne um site desenvolvido como atividade acadêmica sobre o Movimento Brasil Livre (MBL) e o Partido Missão. O conteúdo apresenta informações históricas, a criação da legenda, propostas políticas, as eleições de 2026 e referências para consulta.
 
 > O projeto tem finalidade educativa e informativa. Não é um site oficial do MBL, do Partido Missão ou de qualquer candidatura.
@@ -24,7 +30,6 @@ As páginas compartilham um menu de navegação. A Página 6 tem uma folha de es
 ```text
 Partido-Missao/
 ├── css/
-│   ├── pagina6.css
 │   └── style.css
 ├── html/
 │   ├── index.html
