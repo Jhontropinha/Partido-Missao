@@ -2,7 +2,7 @@
 
 ## Vídeo de apresentação
 
-[![Vídeo de apresentação](video-apresentação/Capa%20Partido%20Missão.png)](video-apresentação/Video%20Apresentação.mp4)
+[![Vídeo de apresentação](./img/Capa%20Partido%20Missão.png)](./video-apresentação/Partido%20Missao%20video.mp4)
 
 > clique na capa para assistir ao video de apresentação.
 
